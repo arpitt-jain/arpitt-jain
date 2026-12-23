@@ -1,0 +1,80 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arpit Jain - Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#0F1622"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="accentGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 60) rotate(135) scale(460 320)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.55"/>
+    </pattern>
+    <linearGradient id="gridMaskGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect x="0" y="0" width="1200" height="270" fill="url(#gridMaskGrad)"/>
+    </mask>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="268" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect width="1200" height="270" fill="url(#bg)"/>
+    <rect width="1200" height="270" fill="url(#accentGlow)"/>
+    <rect width="1200" height="270" fill="url(#dotGrid)" mask="url(#gridMask)"/>
+
+    <!-- Subtle top accent hairline -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#topBar)"/>
+
+    <!-- Architectural right-side schematic lines -->
+    <g opacity="0.22" stroke="#38BDF8" stroke-width="1">
+      <path d="M900 270 L900 186 L954 186 L954 132 L1068 132 L1068 78 L1200 78"/>
+      <path d="M960 270 L960 218 L1030 218 L1030 166 L1120 166 L1120 112 L1200 112" stroke="#8B949E"/>
+      <circle cx="954" cy="186" r="3" fill="#38BDF8"/>
+      <circle cx="1068" cy="132" r="3" fill="#38BDF8"/>
+      <circle cx="1030" cy="218" r="2.5" fill="#8B949E"/>
+      <circle cx="1120" cy="166" r="2.5" fill="#8B949E"/>
+    </g>
+
+    <!-- Status / handle eyebrow -->
+    <g transform="translate(64, 64)">
+      <circle cx="5" cy="5" r="4" fill="#38BDF8"/>
+      <circle cx="5" cy="5" r="8" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+      <text x="20" y="9" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="1.4">@ARPITT-JAIN · SOFTWARE DEVELOPER</text>
+    </g>
+
+    <!-- Primary wordmark -->
+    <text x="64" y="138" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2">Arpit Jain</text>
+
+    <!-- Accent rule -->
+    <rect x="64" y="158" width="56" height="3" rx="1.5" fill="#38BDF8"/>
+
+    <!-- Tagline -->
+    <text x="64" y="198" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.2">Full-Stack Web Developer building practical applications with</text>
+    <text x="64" y="226" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" font-weight="500">TypeScript  ·  React  ·  Node.js  ·  SQLite  ·  Firebase</text>
+
+    <!-- Minimal metadata chip -->
+    <g transform="translate(932, 206)">
+      <rect x="0" y="0" width="204" height="32" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="102" y="20" text-anchor="middle" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">github.com/arpitt-jain</text>
+    </g>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="14" stroke="#21262D" stroke-width="1.5"/>
+</svg>
