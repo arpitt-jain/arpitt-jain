@@ -22,7 +22,7 @@ A **B.Tech Computer Science** student at **K.R. Mangalam University (Class of 20
     <img src="https://img.shields.io/badge/IEEE-Publication-38BDF8?style=for-the-badge&logo=ieee&logoColor=0D1117&labelColor=161B22" alt="IEEE Publication" />
   </a>
   <a href="mailto:arpitjain94075@gmail.com">
-    <img src="https://img.shields.io/badge/Email-arpitjain.contact%40gmail.com-E6EDF3?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=161B22" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-arpitjain94075%40gmail.com-E6EDF3?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=161B22" alt="Email" />
   </a>
 </p>
 
@@ -180,5 +180,5 @@ A **B.Tech Computer Science** student at **K.R. Mangalam University (Class of 20
   <a href="https://www.arpitjain.dev/">Portfolio (arpitjain.dev)</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/arpit-jainnn/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://github.com/arpitt-jain">GitHub</a> &nbsp;·&nbsp;
-  <a href="mailto:arpitjain.contact@gmail.com">arpitjain.contact@gmail.com</a>
+  <a href="mailto:arpitjain94075@gmail.com">arpitjain94075@gmail.com</a>
 </p>
