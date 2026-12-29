@@ -1,80 +1,124 @@
-<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arpit Jain - Full-Stack Web Developer">
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arpit Jain — Full-Stack and AI Systems Engineer">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#0F1622"/>
-      <stop offset="100%" stop-color="#0D1117"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E14"/>
+      <stop offset="50%" stop-color="#0D1420"/>
+      <stop offset="100%" stop-color="#0A0E14"/>
     </linearGradient>
-    <radialGradient id="accentGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 60) rotate(135) scale(460 320)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 70) rotate(135) scale(520 360)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0A0E14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 280) rotate(15) scale(420 260)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0A0E14" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="topBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.75"/>
-      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#0D1117"/>
+      <stop offset="0%" stop-color="#0A0E14"/>
+      <stop offset="22%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="82%" stop-color="#38BDF8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0A0E14"/>
     </linearGradient>
-    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.55"/>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.55"/>
     </pattern>
     <linearGradient id="gridMaskGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
     </linearGradient>
     <mask id="gridMask">
-      <rect x="0" y="0" width="1200" height="270" fill="url(#gridMaskGrad)"/>
+      <rect x="0" y="0" width="1200" height="310" fill="url(#gridMaskGrad)"/>
     </mask>
     <clipPath id="cardClip">
-      <rect x="1" y="1" width="1198" height="268" rx="14"/>
+      <rect x="1" y="1" width="1198" height="308" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Base canvas -->
-    <rect width="1200" height="270" fill="url(#bg)"/>
-    <rect width="1200" height="270" fill="url(#accentGlow)"/>
-    <rect width="1200" height="270" fill="url(#dotGrid)" mask="url(#gridMask)"/>
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect width="1200" height="310" fill="url(#glowCyan)"/>
+    <rect width="1200" height="310" fill="url(#glowIndigo)"/>
+    <rect width="1200" height="310" fill="url(#dotGrid)" mask="url(#gridMask)"/>
 
-    <!-- Subtle top accent hairline -->
-    <rect x="0" y="0" width="1200" height="2" fill="url(#topBar)"/>
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#topBar)"/>
+    <rect x="1" y="1" width="1198" height="308" rx="16" stroke="#1E293B" stroke-width="1.2"/>
 
-    <!-- Architectural right-side schematic lines -->
-    <g opacity="0.22" stroke="#38BDF8" stroke-width="1">
-      <path d="M900 270 L900 186 L954 186 L954 132 L1068 132 L1068 78 L1200 78"/>
-      <path d="M960 270 L960 218 L1030 218 L1030 166 L1120 166 L1120 112 L1200 112" stroke="#8B949E"/>
-      <circle cx="954" cy="186" r="3" fill="#38BDF8"/>
-      <circle cx="1068" cy="132" r="3" fill="#38BDF8"/>
-      <circle cx="1030" cy="218" r="2.5" fill="#8B949E"/>
-      <circle cx="1120" cy="166" r="2.5" fill="#8B949E"/>
+    <!-- Eyebrow status pill -->
+    <g transform="translate(64, 52)">
+      <rect x="0" y="0" width="388" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="17" cy="14" r="4" fill="#34D399"/>
+      <circle cx="17" cy="14" r="7.5" stroke="#34D399" stroke-opacity="0.3" stroke-width="1.2"/>
+      <text x="32" y="18" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.1">@ARPITT-JAIN · DELHI, INDIA · OPEN TO WORK</text>
     </g>
 
-    <!-- Status / handle eyebrow -->
-    <g transform="translate(64, 64)">
-      <circle cx="5" cy="5" r="4" fill="#38BDF8"/>
-      <circle cx="5" cy="5" r="8" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
-      <text x="20" y="9" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="1.4">@ARPITT-JAIN · SOFTWARE DEVELOPER</text>
+    <!-- Main Name -->
+    <text x="64" y="152" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Arpit Jain</text>
+
+    <!-- Role Subtitle -->
+    <text x="64" y="196" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.2">Full-Stack &amp; AI Systems Engineer</text>
+
+    <!-- Stack line -->
+    <text x="64" y="232" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" letter-spacing="0.2">TypeScript · React / Next.js · Python · FastAPI · Local AI &amp; Multi-Agent Systems</text>
+
+    <!-- Bottom accent pills -->
+    <g transform="translate(64, 256)">
+      <rect x="0" y="0" width="142" height="24" rx="6" fill="#111C2E" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="12" y="16" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">B.Tech CSE '27</text>
+
+      <rect x="152" y="0" width="166" height="24" rx="6" fill="#111C2E" stroke="#312E81" stroke-width="1"/>
+      <text x="164" y="16" fill="#A5B4FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">IEEE Published Author</text>
+
+      <rect x="328" y="0" width="136" height="24" rx="6" fill="#111C2E" stroke="#134E4A" stroke-width="1"/>
+      <text x="340" y="16" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">arpitjain.dev ↗</text>
     </g>
 
-    <!-- Primary wordmark -->
-    <text x="64" y="138" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2">Arpit Jain</text>
+    <!-- Right-side floating terminal card -->
+    <g transform="translate(748, 48)">
+      <rect x="0" y="0" width="388" height="214" rx="12" fill="#0B111C" fill-opacity="0.92" stroke="#243247" stroke-width="1.2"/>
+      <!-- Header bar -->
+      <rect x="0" y="0" width="388" height="34" rx="12" fill="#111827"/>
+      <rect x="0" y="22" width="388" height="12" fill="#111827"/>
+      <line x1="0" y1="34" x2="388" y2="34" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="17" r="4.5" fill="#EF4444" fill-opacity="0.85"/>
+      <circle cx="34" cy="17" r="4.5" fill="#F59E0B" fill-opacity="0.85"/>
+      <circle cx="50" cy="17" r="4.5" fill="#10B981" fill-opacity="0.85"/>
+      <text x="194" y="21" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">arpit@profile ~ zsh</text>
 
-    <!-- Accent rule -->
-    <rect x="64" y="158" width="56" height="3" rx="1.5" fill="#38BDF8"/>
+      <!-- Terminal content -->
+      <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <text x="20" y="64" fill="#38BDF8">$</text>
+        <text x="35" y="64" fill="#E2E8F0">cat profile.json</text>
 
-    <!-- Tagline -->
-    <text x="64" y="198" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.2">Full-Stack Web Developer building practical applications with</text>
-    <text x="64" y="226" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" font-weight="500">TypeScript  ·  React  ·  Node.js  ·  SQLite  ·  Firebase</text>
+        <text x="20" y="92" fill="#64748B">{</text>
+        <text x="34" y="114" fill="#7DD3FC">"role"</text>
+        <text x="86" y="114" fill="#94A3B8">:</text>
+        <text x="98" y="114" fill="#A7F3D0">"Full-Stack &amp; AI Engineer"</text>
+        <text x="303" y="114" fill="#64748B">,</text>
 
-    <!-- Minimal metadata chip -->
-    <g transform="translate(932, 206)">
-      <rect x="0" y="0" width="204" height="32" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="102" y="20" text-anchor="middle" fill="#8B949E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">github.com/arpitt-jain</text>
+        <text x="34" y="136" fill="#7DD3FC">"focus"</text>
+        <text x="94" y="136" fill="#94A3B8">:</text>
+        <text x="106" y="136" fill="#A7F3D0">["Web Apps", "Local AI", "OCR"]</text>
+        <text x="348" y="136" fill="#64748B">,</text>
+
+        <text x="34" y="158" fill="#7DD3FC">"shipped"</text>
+        <text x="110" y="158" fill="#94A3B8">:</text>
+        <text x="122" y="158" fill="#FDE68A">"MarketFLOW · CureLink · +4"</text>
+        <text x="345" y="158" fill="#64748B">,</text>
+
+        <text x="34" y="180" fill="#7DD3FC">"status"</text>
+        <text x="102" y="180" fill="#94A3B8">:</text>
+        <text x="114" y="180" fill="#34D399">"building &amp; shipping 🚀"</text>
+
+        <text x="20" y="200" fill="#64748B">}</text>
+      </g>
     </g>
   </g>
-
-  <!-- Outer hairline border -->
-  <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="14" stroke="#21262D" stroke-width="1.5"/>
 </svg>
